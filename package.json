@@ -1,0 +1,21 @@
+{
+  "name": "globaldev-os",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first career operating system for developers improving technical English and international readiness.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @globaldev-os/web",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "preview": "npm run preview --workspace @globaldev-os/web"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
